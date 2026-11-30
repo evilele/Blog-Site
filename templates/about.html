@@ -55,6 +55,13 @@ If I have even more time, I might also document it.
         </dd>
       </div>
       <div class="tl-entry">
+        <dt class="tl-date">Sep</dt>
+        <dd class="tl-body">
+          <strong class="tl-title">Tutor CompSci</strong>
+          <p class="tl-event">How high can I stack this non-deterministic automaton before breaking off the nth band of my context free grammar to not redos my non-turing complete regex? And many other exciting questions of CompSci students.</p>
+        </dd>
+      </div>
+      <div class="tl-entry">
         <dt class="tl-date">Nov</dt>
         <dd class="tl-body">
           <strong class="tl-title">SANS CTF</strong>
@@ -172,6 +179,13 @@ If I have even more time, I might also document it.
     <h3 class="tl-year-heading">2022</h3>
     <dl class="tl-items">
       <div class="tl-entry">
+        <dt class="tl-date">Feb</dt>
+        <dd class="tl-body">
+          <strong class="tl-title">AntiVirus Introspection</strong>
+          <p class="tl-event">First time hearing about how AntiViruses work, started to look into automated signature extraction with Dobin. Will eventually be Dobin's AVRed, similar to DefenderCheck or ThreatCheck.</p>
+        </dd>
+      </div>
+      <div class="tl-entry">
         <dt class="tl-date">Mar</dt>
         <dd class="tl-body">
           <strong class="tl-title">Swiss Hacking Challenge</strong>
@@ -203,7 +217,7 @@ If I have even more time, I might also document it.
         <dt class="tl-date">Nov</dt>
         <dd class="tl-body">
           <strong class="tl-title">OSCP</strong>
-          <p class="tl-event">Achieved the OSCP certification.</p>
+          <p class="tl-event">Achieved the OSCP certification. Have you tried to try harder?</p>
         </dd>
       </div>
     </dl>
@@ -215,8 +229,29 @@ If I have even more time, I might also document it.
       <div class="tl-entry">
         <dt class="tl-date">Mar</dt>
         <dd class="tl-body">
-          <strong class="tl-title">---</strong>
-          <p class="tl-event">..</p>
+          <strong class="tl-title">Internal Phishing Framework</strong>
+          <p class="tl-event">Why use external (insecure) phishing awareness providers, when it's much funnier to write your own funny payloads with your own, dedicated, modular(tm) Lucifer phishing framework?</p>
+        </dd>
+      </div>
+      <div class="tl-entry tl-highlight">
+        <dt class="tl-date">Aug</dt>
+        <dd class="tl-body">
+          <strong class="tl-title">MSc Computer Science</strong>
+          <p class="tl-event">Only Red Teaming felt boring, going back to learn some more. Got baited to learn (to hate) Haskell.</p>
+        </dd>
+      </div>
+      <div class="tl-entry tl-highlight">
+        <dt class="tl-date">Sep</dt>
+        <dd class="tl-body">
+          <strong class="tl-title">Head Tutor Theoretical CompSci</strong>
+          <p class="tl-event">I guess the more veteran guys had enough of answering mine and students questions, so I may now manage 5 theoretical CompSci tutors and 200 annoying students.</p>
+        </dd>
+      </div>
+      <div class="tl-entry">
+        <dt class="tl-date">Dec</dt>
+        <dd class="tl-body">
+          <strong class="tl-title">Malware Detection Approaches</strong>
+          <p class="tl-event">My first (formal) contact with EDRs, received highest mark for comparing state of the art vs state of practice malware detection approaches.</p>
         </dd>
       </div>
     </dl>
@@ -232,12 +267,33 @@ If I have even more time, I might also document it.
           <p class="tl-event">I saw no more immediate challenges on the Red Team side, IR will surely be more exciting.</p>
         </dd>
       </div>
+      <div class="tl-entry">
+        <dt class="tl-date">Feb</dt>
+        <dd class="tl-body">
+          <strong class="tl-title">MSc Computer Science</strong>
+          <p class="tl-event">More theoretical CompScie, more ML fundamentals. Also I should've learned some C++, tough learned more about C++ when f*cking around with Windows internals.</p>
+        </dd>
+      </div>
+      <div class="tl-entry">
+        <dt class="tl-date">Aug</dt>
+        <dd class="tl-body">
+          <strong class="tl-title">MSc Computer Science</strong>
+          <p class="tl-event">Investigating the impact of HTTP/3 encryption against current network traffic analysis technologies and implemented an anti-EDR lab for BSc students to get to learn EDR detections and EDR bypasses.</p>
+        </dd>
+      </div>
     </dl>
   </div>
 
   <div class="tl-year">
     <h3 class="tl-year-heading">2025</h3>
     <dl class="tl-items">
+      <div class="tl-entry">
+        <dt class="tl-date">Feb</dt>
+        <dd class="tl-body">
+          <strong class="tl-title">MSc Computer Science</strong>
+          <p class="tl-event">Implementing a modular test bench for repeated malware sample impact testing against state of the art EDRs. I.e. whiping, encrypting, destroying, dosing my own VM with shitty PS scripts and watching EDRs do almost nothing. Also received highest marks.</p>
+        </dd>
+      </div>
       <div class="tl-entry">
         <dt class="tl-date">Mar</dt>
         <dd class="tl-body">
@@ -314,8 +370,8 @@ If I have even more time, I might also document it.
 
 <style>
 section.timeline {
-  --spine-x: 3.4rem;
-  --dot-size: 10px;
+  --green: #5ce65c;
+  --spine: 3.4rem;
   margin-top: 1.6rem;
   font-family: inherit;
 }
@@ -327,16 +383,27 @@ section.timeline .tl-year {
 section.timeline .tl-year-heading {
   font-size: 1.6rem;
   line-height: 1.1;
-  margin: 0 0 0.75rem 0;
+  margin: 0 0 0.75rem;
   letter-spacing: 0.04em;
-  color: #5ce65c;
+  color: var(--green);
 }
 
+/* Single continuous spine for the year */
 section.timeline .tl-items {
   position: relative;
   margin: 0;
-  padding-left: 0;
-  border-left: none;
+  padding: 0;
+}
+
+section.timeline .tl-items::before {
+  content: "";
+  position: absolute;
+  left: var(--spine);
+  top: 0.45rem;
+  bottom: 0.45rem;
+  width: 2px;
+  transform: translateX(-50%);
+  background: rgba(92, 230, 92, 0.35);
 }
 
 section.timeline .tl-entry {
@@ -352,41 +419,20 @@ section.timeline .tl-entry:last-child {
   margin-bottom: 0;
 }
 
-/* Spine segment connecting each entry down to the next */
-section.timeline .tl-entry::after {
-  content: "";
-  position: absolute;
-  left: calc(var(--spine-x) - 1px);
-  top: 0.45rem;
-  bottom: -1.15rem;
-  width: 2px;
-  background: rgba(92, 230, 92, 0.35);
-  z-index: 1;
-}
-
-section.timeline .tl-entry:last-child::after {
-  display: none;
-}
-
-/* Extend the line before a highlight so it reaches the lowered highlight dot */
-section.timeline .tl-entry:has(+ .tl-highlight)::after {
-  bottom: -1.75rem;
-}
-
-/* Dot on the spine */
+/* Dot centered on the spine */
 section.timeline .tl-entry::before {
   content: "";
   position: absolute;
-  left: calc(var(--spine-x) - var(--dot-size) / 2);
+  left: var(--spine);
   top: 0.42rem;
-  width: var(--dot-size);
-  height: var(--dot-size);
+  width: 10px;
+  height: 10px;
   border-radius: 50%;
-  background: #5ce65c;
-  z-index: 2;
+  transform: translateX(-50%);
+  background: var(--green);
+  z-index: 1;
 }
 
-/* Date on the left of the spine/dot */
 section.timeline .tl-date {
   position: absolute;
   left: 0;
@@ -397,7 +443,6 @@ section.timeline .tl-date {
   line-height: 1.5;
   opacity: 0.75;
   margin: 0;
-  z-index: 2;
 }
 
 section.timeline .tl-body {
@@ -414,32 +459,27 @@ section.timeline .tl-title {
 
 section.timeline .tl-event {
   margin: 0;
-  line-height: 1.85;
+  line-height: 1.45;
   opacity: 0.92;
 }
 
-/* Highlighted entries */
+/* Highlight card without layout-shifting border */
 section.timeline .tl-entry.tl-highlight {
   background: rgba(255, 255, 255, 0.08);
-  border: 1px solid rgba(255, 255, 255, 0.14);
+  box-shadow: inset 0 0 0 1px rgba(255, 255, 255, 0.14);
   border-radius: 3px;
   padding: 0.5rem 0.7rem 0.5rem 4.4rem;
 }
 
 section.timeline .tl-entry.tl-highlight .tl-date {
-  left: 0.4rem;
+  left: 0.45rem;
   top: 0.5rem;
-  width: 2.3rem;
+  width: 2.25rem;
 }
 
 section.timeline .tl-entry.tl-highlight::before {
-  top: calc(0.42rem + 0.5rem + 1px);
+  top: calc(0.42rem + 0.5rem);
   background: #e2e8f0;
-}
-
-section.timeline .tl-entry.tl-highlight::after {
-  top: calc(0.45rem + 0.5rem + 1px);
-  bottom: -1.55rem;
 }
 </style>
 {% endblock %}
